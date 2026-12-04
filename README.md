@@ -8,6 +8,8 @@
 
 # Hearth
 
+*A sample codebase by Cantus Works*
+
 Hearth is a local services marketplace. Sellers publish services with bookable
 time slots, buyers pick a slot and pay through Stripe Checkout, and the two
 sides talk in a per-booking chat. Sellers can attach photos to listings, buyers
